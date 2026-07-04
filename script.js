@@ -7,7 +7,7 @@
 // ============================================
 // 1. THREE.JS - 3D INTERACTIVE BACKGROUND
 // ============================================
-(function initHeroScene() {"
+(function initHeroScene() {
   const canvas = document.getElementById('heroCanvas');
   if (!canvas) return;
 
@@ -72,9 +72,9 @@
 
     const hoseGroup = new THREE.Group();
     const hoses = [];
-    const colors = [0x38bdf8, 0x4b5563, 0x1d3254];
+    const customColors = [0x38bdf8, 0x4b5563, 0x1d3254];
     for (let i = 0; i < 12; i++) {
-      const link = createHoseLink(colors[i % colors.length]);
+      const link = createHoseLink(customColors[i % customColors.length]);
       link.position.set((Math.random() - 0.5) * 22, (Math.random() - 0.5) * 14, (Math.random() - 0.5) * 14 - 5);
       link.rotation.set(Math.random() * Math.PI, Math.random() * Math.PI, 0);
       hoseGroup.add(link);
